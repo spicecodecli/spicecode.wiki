@@ -97,26 +97,6 @@ Esta página documenta as histórias de usuário para o desenvolvimento do Spice
 
 ***
 
-## Persona: Ana - Tech Lead
-
-**Nome**: Ana  
-**Profissão**: Tech Lead  
-**Objetivo**:
-- Garantir a qualidade do código em sua equipe.
-- Facilitar a colaboração entre desenvolvedores com diferentes níveis de experiência.
-- Automatizar processos para aumentar a eficiência da equipe.
-
-**Desafios**:
-- Precisa garantir que o código da equipe siga padrões de qualidade.
-- Tem dificuldade em monitorar métricas de código em projetos grandes.
-- Precisa de ferramentas que sejam fáceis de adotar por toda a equipe.
-
-**Como o SpiceCode CLI ajuda Ana**:
-- **Padronização**: Garante que todos os membros da equipe sigam as mesmas métricas de qualidade.
-- **Relatórios Detalhados**: Gera relatórios em formatos como JSON ou CSV.
-- **Fácil Adoção**: Simples de usar e não requer configurações complexas.
-- **Extensibilidade**: Open source, permitindo personalizações para necessidades específicas.
-
 ### Histórias de Usuário para Ana (Primeira Entrega)
 
 1. **Como** Ana, **eu quero** integrar a ferramenta ao pipeline de CI/CD, **para que** a análise de código seja feita automaticamente em cada commit.  
