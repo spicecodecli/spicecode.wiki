@@ -55,6 +55,8 @@ Esta página documenta as histórias de usuário para o desenvolvimento do Spice
 * Fácil Adoção: A CLI é simples de usar e não requer configurações complexas, o que facilita a adoção pela equipe.
 * Extensibilidade: Como a CLI é open source, ela pode personalizá-la para atender às necessidades específicas da equipe.
 
+***
+
 ### Histórias de Usuário para Oscar (Primeira Entrega)
 
 1. **Como** Oscar, **eu quero** analisar meu código em Python, **para que** eu possa identificar e corrigir vulnerabilidades.  
