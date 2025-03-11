@@ -8,11 +8,13 @@ Escrever a introdução a historia de usuario.
 * Profissão: Desenvolvedor Full-Stack
 
 ### Objetivos:
-    Melhorar a qualidade do código em seus projetos.
-    Automatizar tarefas repetitivas, como análise de código.
-    Aprender e se manter atualizado com as melhores práticas de desenvolvimento.
+
+* Melhorar a qualidade do código em seus projetos.
+* Automatizar tarefas repetitivas, como análise de código.
+* Aprender e se manter atualizado com as melhores práticas de desenvolvimento.
 
 ### Desafios:
+
 * Trabalha em projetos com múltiplas linguagens de programação (Python, JavaScript, Ruby, Go).
 * Precisa garantir que o código seja limpo, eficiente e bem documentado.
 * Tem pouco tempo para configurar ferramentas complexas.
@@ -31,6 +33,7 @@ Escrever a introdução a historia de usuario.
 * Profissão: Tech Lead
 
 ## Objetivo:
+
 * Garantir a qualidade do código em sua equipe.
 * Facilitar a colaboração entre desenvolvedores com diferentes níveis de experiência.
 * Automatizar processos para aumentar a eficiência da equipe.
